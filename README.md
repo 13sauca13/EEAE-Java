@@ -148,9 +148,9 @@ where javac
 >java HolaMundo
 >```
 >
->1. HolaMundo.java   → código fuente
->2. HolaMundo.class  → bytecode (creado por el compilador: javac)
->3. java HolaMundo   → ejecución en la JVM
+>1. `HolaMundo.java`   → código fuente
+>2. `HolaMundo.class`  → bytecode (creado por el compilador: javac)
+>3. `java HolaMundo`   → ejecución en la JVM
 
 ### Editor o IDE
 

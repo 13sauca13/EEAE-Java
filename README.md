@@ -156,8 +156,133 @@ where javac
 
 ### Editor o IDE
 
-Un **editor** (como Visual Studio Code con extensiones de Java) es ligero. Un **IDE** integra editor, compilador, depurador y gestión de proyectos. El curso utiliza **IntelliJ IDEA**: creas un proyecto, eliges el JDK, añades una clase y la ejecutas con el botón verde.
+Un editor (como Visual Studio Code con extensiones de Java) es ligero. Un **IDE** integra editor, compilador, depurador y gestión de proyectos.
+
+En el curso utilizaremos **IntelliJ IDEA**. Existía versión Ultimate de pago y Community Edition, gratuita, pero ahora es un mismo programa con dos opciones de suscripción una vez instalado; NO vamos a pagar.
+
+El IDE no sustituye al compilador ni a la JVM (como vimos en el ejemplo anterior), simplemente utiliza las herramientas del JDK para compilar y ejecutar nuestros programas de una forma más cómoda.
 
 ### Documentación
 
-La referencia principal es la documentación oficial de Oracle, y en especial la **API de Java SE**, donde se describe cada clase y cada método. El portal dev.java ofrece tutoriales.
+La referencia principal es la documentación oficial de Java SE, conocida como API Documentation o simplemente Java API. En ella se describe cada paquete, clase, interfaz, atributo y método disponible en la biblioteca estándar de Java.
+
+Al consultar una clase conviene fijarse especialmente en:
+- Su descripción general.
+- Los constructores disponibles.
+- Los métodos públicos.
+- Los parámetros que recibe cada método.
+- El valor que devuelve.
+- Las excepciones que puede lanzar.
+- Los ejemplos y notas de uso, cuando existan.
+
+Además de la API, el portal dev.java ofrece tutoriales, guías, novedades del lenguaje y material formativo mantenido por la comunidad de OpenJDK y los responsables del ecosistema Java.
+
+## 3. Primeros pasos
+
+### Hola Mundo
+
+```java
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hola, Java!");
+    }
+}
+```
+#### La clase
+Todo programa Java está organizado en clases. Una clase agrupa datos y métodos relacionados.
+
+La palabra clave `public` indica que la clase puede utilizarse desde otras partes del programa, mientras que `class` señala que estamos definiendo una nueva clase llamada `HelloWorld`.
+
+Cuando una clase es pública, el archivo debe tener exactamente el mismo nombre que la clase: `HelloWorld.java`
+
+#### El método main
+```java
+public static void main(String[] args)
+```
+Es el punto de entrada del programa. 
+
+**Cuando ejecutamos una aplicación Java, la JVM busca este método y comienza su ejecución desde él.**
+
+Por el momento todo programa Java ejecutable necesita un método main.
+
+#### Las palabras clave
+Dentro de la declaración de `main` aparecen varios elementos:
+```java
+public static void main(String[] args)
+```
+- `public`: permite que la JVM pueda acceder al método o no (es un método público).
+- `static`: permite llamar al método sin instanciar la clase.
+- `void`: indica que el método no devuelve ningún valor.
+- `String[] args`: contiene los argumentos que pueden pasarse al programa desde la línea de comandos.
+
+#### Mostrar información por pantalla
+```java
+System.out.println("Hola, Java!");
+```
+
+La instrucción `System.out.println()` escribe texto en la consola y, al terminar, avanza a la línea siguiente.
+>[!IMPORTANT]
+>No es necesario memorizar todas las clases, métodos o parámetros disponibles; lo importante es saber localizar la información y entender cómo interpretarla.
+>Siempre que necesitemos utilizar una clase, método o funcionalidad nueva, debemos consultar su documentación oficial.
+>
+>Para mostrar texto por pantalla utilizamos el método `println()`, que pertenece a la clase `PrintStream`. Su documentación oficial puede consultarse en:
+>
+>[Documentación de PrintStream.println()](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/module-summary.html)
+
+#### Instrucciones y bloques
+En Java, la mayoría de instrucciones terminan con un punto y coma:
+```java
+System.out.println("Hola");
+```
+Los bloques de código se delimitan mediante llaves:
+```java
+{
+    // código
+}
+```
+Las llaves indican qué instrucciones pertenecen a una clase, método, bucle o estructura de control.
+
+#### Comentarios
+
+Los comentarios son ignorados por el compilador y no forman parte de la ejecución del programa.
+
+Comentario de una línea
+```java
+// Este comentario ocupa una sola línea
+```
+
+Comentario de varias líneas
+```java
+/*
+   Este comentario
+   puede ocupar
+   varias líneas
+*/
+```
+##### Comentarios de documentación (Javadoc)
+```java
+/**
+ * Calcula el área de un círculo.
+ * @param radio radio del círculo
+ * @return área calculada
+ */
+```
+ Este tipo de comentario especial se conoce como **Javadoc**. A diferencia de los comentarios normales, no está pensado únicamente para ayudar al programador que lee el código, sino también para generar documentación técnica de forma automática.
+
+La herramienta Javadoc está incluida en el JDK y analiza el código fuente en busca de comentarios con el formato /** ... */. A partir de ellos genera páginas HTML navegables similares a la documentación oficial de la API de Java.
+
+Para generar la documentación de un proyecto desde la línea de comandos podemos utilizar:
+```bash
+javadoc MiClase.java
+```
+Tras ejecutarlo, se crea un conjunto de páginas web que describen las clases, métodos, constructores y atributos documentados.
+
+Los elementos más habituales en un comentario Javadoc son:
+Etiqueta | Descripción
+--- | ---
+@param | Describe un parámetro del método.
+@return	| Describe el valor devuelto.
+@throws	| Indica las excepciones que puede lanzar.
+@author	| Autor del código.
+@version	| Versión del componente.
+@see	| Referencia a otra clase o método relacionado.

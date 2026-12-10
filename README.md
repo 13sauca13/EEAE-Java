@@ -25,9 +25,9 @@ A partir de Java 11 Oracle dejó de distribuirlo por separado y actualmente suel
 > - JRE (Java Runtime Environment): Solo servía para ejecutar programas Java. No incluía el compilador javac. Era más pequeño.
 > - JDK (Java Development Kit): Incluía todo lo del JRE. Además incluía herramientas de desarrollo. Permitía programar y compilar.
 > 
-> Por ejemplo, en una empresa podías tener: El desarrollador → JDK. / El usuario final → JRE.
+> Por ejemplo, en los equipos: El desarrollador → JDK. / El usuario final → JRE.
 > 
-> A partir de Java 9 Oracle empezó una reorganización importante del ecosistema Java. Con Java 9 apareció el sistema de módulos (Project Jigsaw) y comenzaron a difuminarse las diferencias prácticas entre JDK y JRE.
+> A partir de Java 9 Oracle empezó una reorganización importante del ecosistema Java. Con Java 9 apareció el sistema de módulos (*[Project Jigsaw](https://openjdk.org/projects/jigsaw/)*) y comenzaron a difuminarse las diferencias prácticas entre JDK y JRE.
 > 
 > A partir de Java 11 Oracle dejó de ofrecer un instalador oficial independiente del JRE. Es decir: Puedes instalar un JDK y ejecutar programas, ya no existe un "Oracle JRE 17" o "Oracle JRE 26" descargable como ocurría en Java 8.
 >

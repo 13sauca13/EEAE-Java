@@ -286,3 +286,58 @@ Etiqueta | Descripción
 @author	| Autor del código.
 @version	| Versión del componente.
 @see	| Referencia a otra clase o método relacionado.
+
+## 4. Variables y tipos de datos
+
+Una **variable** es un espacio con nombre que guarda un valor **de un tipo concreto**.
+
+```java
+String name = "Antonio";
+name = "Profe";        // se puede cambiar el valor
+name = 37;             // error: no se puede cambiar el tipo
+
+// Desde Java 10 es posible utilizar la palabra clave var para que el compilador deduzca automáticamente el tipo de la variable:
+var year = 2025;          // el compilador deduce int
+
+// Si queremos impedir que una variable cambie de valor después de ser inicializada, utilizamos la palabra clave final
+final String EMAIL = "antonio@mail.com"; // constante
+```
+
+Java es un lenguaje de tipado estático, por lo que **el tipo de una variable queda fijado en el momento de su declaración**.
+
+>[!TIP]
+>**Convenciones:**
+>- variables y métodos en `camelCase`
+>- clases en `PascalCase`
+>- constantes en `MAYUSCULAS_CON_GUIONES`.
+
+### Tipos primitivos
+Los tipos primitivos almacenan directamente su valor y constituyen los bloques básicos sobre los que se construye el resto del lenguaje.
+
+| Tipo | Tamaño | Uso | Ejemplo |
+| --- | --- | --- | --- |
+| `byte` | 8 bits | entero pequeño (-128 a 127) | `byte b = 10;` |
+| `short` | 16 bits | entero | `short s = 300;` |
+| `int` | 32 bits | entero habitual | `int i = 37;` |
+| `long` | 64 bits | entero grande | `long l = 5000000000L;` |
+| `float` | 32 bits | decimal | `float f = 1.5f;` |
+| `double` | 64 bits | decimal habitual | `double d = 1.77;` |
+| `char` | 16 bits | un carácter | `char c = 'a';` |
+| `boolean` | no definido | verdadero o falso | `boolean ok = true;` |
+
+Algunos tipos requieren sufijos para indicar correctamente el valor
+```java
+long population = 8_200_000_000L;
+
+float price = 12.5f;
+```
+También pueden utilizarse guiones bajos para mejorar la legibilidad de números largos.
+
+Para números enteros usaremos normalmente int, para números decimales double y para importes económicos BigDecimal (evitamos errores de redondeo). Estas tres opciones cubren la inmensa mayoría de situaciones habituales.
+
+>[!TIP]
+>`String` **no es primitivo**: es una clase incluida en la biblioteca estándar de Java.
+>
+>Las cadenas van entre comillas dobles y los `char` entre simples.
+
+

@@ -66,6 +66,8 @@ Existen diferentes distribuciones de JDK:
 
 **Si quieres programar en Java, necesitas un JDK.**
 
+---
+
 Java no se compila directamente a código del procesador:
 
 1. Escribes el código fuente en un archivo `.java`.

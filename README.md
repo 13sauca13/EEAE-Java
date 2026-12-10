@@ -1,7 +1,12 @@
 # EEAE-Java
 ## 1. Introducción y contexto
 
-James Gosling y su equipo empezaron el proyecto en Sun Microsystems en 1991, con el nombre de *Oak*. Java se publicó en 1995 con el lema *Write once, run anywhere* (escribe una vez, ejecuta en cualquier sitio). Oracle compró Sun en 2010 y desde entonces dirige su desarrollo junto a la comunidad de OpenJDK.
+James Gosling y su equipo empezaron el proyecto en Sun Microsystems en 1991, con el nombre de *Oak*. 
+
+Java se publicó en 1995 con el lema *Write once, run anywhere* (escribe una vez, ejecuta en cualquier sitio).
+
+Oracle compró Sun en 2010 y desde entonces dirige su desarrollo junto a la comunidad de OpenJDK.
+
 Al principio Java permitía programar *applets* (pequeños programas que podían ser incrustados en las páginas web), pero con el tiempo se fue reconvirtiendo y posicionando más del lado del server.
 
 ### El ecosistema Java

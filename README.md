@@ -9,6 +9,20 @@ Oracle compró Sun en 2010 y desde entonces dirige su desarrollo junto a la comu
 
 Al principio Java permitía programar *applets* (pequeños programas que podían ser incrustados en las páginas web), pero con el tiempo se fue reconvirtiendo y posicionando más del lado del server.
 
+### Características y usos
+
+Es un lenguaje de tipado estático, lo que significa que cada variable tiene un tipo definido y el compilador comprueba que las operaciones realizadas sobre ella sean correctas antes de ejecutar el programa. También es un lenguaje orientado a objetos, donde los programas se organizan mediante clases y objetos.
+
+Es multiplataforma, ya que el mismo programa compilado puede ejecutarse en distintos sistemas operativos gracias a la Máquina Virtual de Java (JVM) que veremos en el siguiente punto. Además, gestiona automáticamente la memoria mediante un recolector de basura (Garbage Collector), que libera los objetos que ya no se utilizan y reduce la posibilidad de errores relacionados con la gestión manual de memoria.
+
+Actualmente Java se utiliza principalmente en:
+- Aplicaciones de servidor y empresariales.
+- Servicios web y APIs REST.
+- Desarrollo de microservicios mediante frameworks como Spring Boot.
+- Aplicaciones Android, donde comparte protagonismo con Kotlin.
+- Sistemas de procesamiento de grandes volúmenes de datos.
+- Aplicaciones de escritorio y herramientas multiplataforma.
+
 ### El ecosistema Java
 Cuando se habla de Java en realidad estamos hablando de varias tecnologías diferentes pero relacionadas:
 
@@ -73,16 +87,12 @@ Las "tecnologías" de las que hablamos arriba (JVM, JRE, JDK) son una implementa
 **Java SE** es la especificación estándar de Java. Define el lenguaje, la máquina virtual y las bibliotecas básicas. **Java EE** (actualmente Jakarta EE) fue una especificación que ampliaba Java SE con tecnologías orientadas al desarrollo de aplicaciones empresariales y servicios web, incluía Java SE y más cosas. **Java ME** (Micro Edition) era una plataforma diseñada para dispositivos con recursos limitados, alcanzó una gran popularidad en los móviles anteriores a Android e iPhone (Snake III fue programado en JavaME). Actualmente sigue existiendo para ciertos dispositivos especializados, aunque su uso es mucho más reducido que en el pasado (IoT, electrónica especializada...).
 
 >[!TIP]
->Cuando descargo e instalo:
+>Cuando descargamos e instalamos:
 >- Eclipse Temurin 25
 >- OpenJDK 25
 >- Oracle JDK 25
 >
 > Lo que estoy haciendo es instalar un JDK de Java SE 25
-
-### Características y usos
-
-Es de **tipado estático** (cada variable tiene un tipo fijo), orientado a objetos, multiplataforma, gestiona la memoria automáticamente con el **recolector de basura** y admite concurrencia. Se usa sobre todo en aplicaciones de servidor y empresariales (por ejemplo, con Spring), en Android (hoy convive con Kotlin), en grandes volúmenes de datos y en aplicaciones de escritorio.
 
 ### Versiones
 
@@ -90,14 +100,43 @@ Hay una versión nueva cada seis meses. Algunas son **LTS** (soporte a largo pla
 
 ## 2. Entorno de trabajo
 
-### Instalación
+### Instalación del JDK
+Para desarrollar aplicaciones Java necesitamos instalar un JDK (Java Development Kit). Existen varias distribuciones compatibles con la especificación de Java SE y aunque procedan de organizaciones distintas, todas permiten desarrollar y ejecutar programas Java de forma prácticamente idéntica.
 
-Instala un JDK (Oracle JDK, Temurin, Corretto...) y compruébalo en una terminal:
+Para esta asignatura utilizaremos Java 25 LTS.
+
+Instalamos un JDK (Oracle JDK, Temurin, Corretto...) y comprobamos en una terminal:
 
 ```bash
 java -version
+```
+Comprobamos también la versión del compilador:
+```bash
 javac -version
 ```
+Si ambos comandos funcionan, significa que el sistema encuentra tanto la máquina virtual como las herramientas de desarrollo.
+
+Durante la instalación suele añadirse automáticamente Java a la variable de entorno PATH. Gracias a ello podemos ejecutar comandos como java o javac desde cualquier carpeta.
+
+Para verificar dónde está instalado Java podemos utilizar:
+```bash
+where java
+where javac
+```
+
+>[!NOTE]
+>Podemos usar Java sin un IDE. Para entender la compilación y ejecución vamos a probarlo.
+>
+>Creamos un archivo llamado HolaMundo.java:
+>```bash
+>public class HolaMundo {
+>
+>    public static void main(String[] args) {
+>        System.out.println("Hola Java");
+>    }
+>
+>}
+>```
 
 ### Editor o IDE
 

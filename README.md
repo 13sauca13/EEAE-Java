@@ -33,6 +33,19 @@ A partir de Java 11 Oracle dejó de distribuirlo por separado y actualmente suel
 >
 > Tradicionalmente Java distinguía entre JRE (para ejecutar programas) y JDK (para desarrollarlos). Actualmente las distribuciones modernas suelen instalar directamente un JDK, que ya incluye todo lo necesario tanto para ejecutar como para desarrollar aplicaciones Java.
 
+#### JDK (Java Development Kit)
+El JDK es el conjunto de herramientas necesarias para desarrollar aplicaciones Java. Incluye:
+- JVM.
+- Bibliotecas estándar.
+- Compilador javac.
+- Documentación.
+- Herramientas de depuración y diagnóstico.
+
+Existen diferentes distribuciones de JDK:
+- OpenJDK: Es la implementación oficial de código abierto de Java. (E incluso hay distribuciones basadas en ella: Eclipse Temerium, Amazon Coretto, Azul Zulu...)
+- Oracle JDK: Es la distribución proporcionada directamente por Oracle.
+
+**Si quieres programar en Java, necesitas un JDK.**
 
 Java no se compila directamente a código del procesador:
 
@@ -42,9 +55,25 @@ Java no se compila directamente a código del procesador:
 
 Por eso el mismo `.class` funciona en Windows, Linux o macOS.
 
-- **JVM:** ejecuta el bytecode.
-- **JRE:** JVM y bibliotecas para ejecutar.
-- **JDK:** todo lo anterior y las herramientas para programar.
+>[!TIP]
+>- **JVM:** ejecuta el bytecode.
+>- **JRE:** JVM y bibliotecas para ejecutar.
+>- **JDK:** todo lo anterior y las herramientas para programar.
+
+#### Las plataformas o especifícaciones
+Una especificación es un conjunto de normas que define cómo debe funcionar una tecnología. En Java, la especificación describe el lenguaje, las bibliotecas, etc.
+
+Las "tecnologías" de las que hablamos arriba (JVM, JRE, JDK) son una implementación concreta de esa especificación.
+
+**Java SE** es la especificación estándar de Java. Define el lenguaje, la máquina virtual y las bibliotecas básicas. **Java EE** (actualmente Jakarta EE) fue una especificación que ampliaba Java SE con tecnologías orientadas al desarrollo de aplicaciones empresariales y servicios web, incluía Java SE y más cosas. **Java ME** (Micro Edition) era una plataforma diseñada para dispositivos con recursos limitados, alcanzó una gran popularidad en los móviles anteriores a Android e iPhone (Snake III fue programado en JavaME). Actualmente sigue existiendo para ciertos dispositivos especializados, aunque su uso es mucho más reducido que en el pasado (IoT, electrónica especializada...).
+
+>[!TIP]
+>Cuando descargo e instalo:
+>- Eclipse Temurin 25
+>- OpenJDK 25
+>- Oracle JDK 25
+>
+> Lo que estoy haciendo es instalar un JDK de Java SE 25
 
 ### Características y usos
 

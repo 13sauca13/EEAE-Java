@@ -128,7 +128,7 @@ where javac
 >Podemos usar Java sin un IDE. Para entender la compilación y ejecución vamos a probarlo.
 >
 >Creamos un archivo llamado HolaMundo.java:
->```bash
+>```java
 >public class HolaMundo {
 >
 >    public static void main(String[] args) {
@@ -137,6 +137,20 @@ where javac
 >
 >}
 >```
+>Lo compilamos:
+>```bash
+>javac HolaMundo.java
+>```
+>Si no hay errores aparecerá un nuevo archivo `HolaMundo.class`, este archivo contiene el bytecode generado por el compilador.
+>
+>Para ejecutarlo escribimos:
+>```bash
+>java HolaMundo
+>```
+>
+>HolaMundo.java   → código fuente
+>HolaMundo.class  → bytecode (creado por el compilador: javac)
+>java HolaMundo   → ejecución en la JVM
 
 ### Editor o IDE
 

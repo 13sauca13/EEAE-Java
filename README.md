@@ -25,7 +25,7 @@ Es de **tipado estático** (cada variable tiene un tipo fijo), orientado a objet
 
 Hay una versión nueva cada seis meses. Algunas son **LTS** (soporte a largo plazo): 8, 11, 17, 21 y 25. Para aprender conviene usar la última LTS.
 
-## 2. Entorno de trabajo (0:42)
+## 2. Entorno de trabajo
 
 ### Instalación
 
